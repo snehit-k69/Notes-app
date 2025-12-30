@@ -30,8 +30,6 @@ npm run dev
 ```
 ## 📸 Preview
 
-## 📸 Preview
-
 <p align="center">
   <img src="public/Notes.png" alt="Notes App Preview" width="800"/>
 </p>
